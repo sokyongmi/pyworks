@@ -20,9 +20,17 @@ for y in range(1,11):
 # 숫자 1부터 10까지 홀수만 출력
 for y in range(2,11,2):
     print(y)   
-'''
 
 for y in range(1,11):
-    if y%2==0:
+    if y//6==0:
         print(y)
 print("="*20)     
+'''
+total=0
+for i in range(1,101):
+    if i%4==0:
+        total = total+i
+    else:
+        total=total
+
+print(total)    

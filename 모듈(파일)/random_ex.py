@@ -24,3 +24,6 @@ else:
 fruits =["딸기","사과","배","감","포도"]
 
 print(random.choice(fruits))
+
+cars=["소나타","그랜저","티코","산타페","제네시스","팰리세이드"]
+print(random.choice(cars))

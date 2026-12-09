@@ -29,14 +29,28 @@ value=myabs(-5.5)
 value1=abs(20)
 print(value) 
 print(value1)   
-"""
+
 
 # 두 수의 곱을 계산하는 함수
-def multi(x,y):
-    return x*y
+def multi(x,y):b    return x*y
 
 x=float(input("숫자를 입력하세요"))
 y=float(input("숫자를 입력하세요"))
 value2=multi(x,y)
 print(value2)   
 print(multi(x,y))
+"""
+
+def my_abs(x):
+    if x < 0:
+        return -x
+    else:
+        return x
+
+x=float(input("음수를 입력하세요"))
+y=float(input("양수를 입력하세요"))
+x=my_abs(x)
+y=my_abs(y)
+
+print(f"value1 : {x}")
+print(f"value2 : {y}")

@@ -17,8 +17,6 @@ carts=["라면","달걀","토마토"] # 리스트
 for item in carts:
     print(item)
 
-
-
 seasons =[]  # 빈 리스트
 
 # 요소 추가 함수 - append()
@@ -31,7 +29,6 @@ seasons.append("겨울")
 # 전체 요소 출력
 for item in seasons:
        print(item)
-
 
 # 숫자를 저장하는 리스트
 floor = 9  # 변수

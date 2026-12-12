@@ -1,0 +1,4 @@
+Hello!! World 
+안녕하세요?
+python을 배워보자
+250
